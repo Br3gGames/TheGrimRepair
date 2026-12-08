@@ -2,6 +2,11 @@
 
 [Full Changelog] [Previous Releases]
 
+## [1.4.7] - 2026-12-08
+
+### Added
+- Support for 12.1.7
+
 ## [1.4.6] - 2026-10-14
 
 ### Added
@@ -242,7 +247,7 @@
 - Auto repairs using personal funds or guild repairs (if available)
 - Auto sells gray items, optionally keep items which should become eligible for transmog in a future WoW update
 
-[Full Changelog]: https://github.com/Br3gGames/TheGrimRepair/compare/1.4.5...1.4.6
+[Full Changelog]: https://github.com/Br3gGames/TheGrimRepair/compare/1.4.6...1.4.7
 [Previous Releases]: https://github.com/Br3gGames/TheGrimRepair/releases
 [0.0.1]: https://github.com/Br3gGames/TheGrimRepair/releases/tag/0.0.1
 [0.0.2]: https://github.com/Br3gGames/TheGrimRepair/releases/tag/0.0.2
@@ -282,3 +287,4 @@
 [1.4.4]: https://github.com/Br3gGames/TheGrimRepair/releases/tag/1.4.4
 [1.4.5]: https://github.com/Br3gGames/TheGrimRepair/releases/tag/1.4.5
 [1.4.6]: https://github.com/Br3gGames/TheGrimRepair/releases/tag/1.4.6
+[1.4.7]: https://github.com/Br3gGames/TheGrimRepair/releases/tag/1.4.7
